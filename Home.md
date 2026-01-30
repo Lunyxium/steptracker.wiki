@@ -58,15 +58,21 @@ TESTEX, Schweiz</p>
 | **Persistente Storage** | Firebase Firestore + Offline-Cache | ✓ |
 | **Authentifizierung** | Firebase Auth (Email/Passwort) | ✓ |
 
----
+***
 
 ## Screenshots
 
+
 | Login | Home | History | Settings |
 |-------|------|---------|----------|
-| ![Login](https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/mockup-login.png) | ![Home](https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/mockup-home.png) | ![History](https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/mockup-history.png) | ![Settings](https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/mockup-settings.png) |
+| <img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_1.png" width="80%"> | <img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_2.png" width="80%"> | <img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_3.png" width="80%"> | <img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_4.png" width="80%"> |
+## [>Link zum kompletten Mockup-Plan-Dokument<](https://github.com/Lunyxium/steptracker/blob/master/documentation/StepTracker-Idea.pdf)
+<br/>
 
----
+
+***
+
+
 
 ## Dokumentations-Übersicht
 
@@ -74,7 +80,7 @@ TESTEX, Schweiz</p>
 
 | Seite | Beschreibung |
 |-------|--------------|
-| [[Technische Übersicht|Technische-Übersicht]] | Framework, Libraries, Architektur, Dateistruktur |
+| [[Technische Übersicht]] | Framework, Libraries, Architektur, Dateistruktur |
 | [[Anforderungs-Mapping]] | Detaillierte Beschreibung aller Sensoren, Aktoren und Services |
 | [[Firebase-Struktur]] | Collections, Dokumente, Security Rules, Setup-Anleitung |
 
@@ -83,7 +89,7 @@ TESTEX, Schweiz</p>
 | Seite | Beschreibung |
 |-------|--------------|
 | [[Testfälle]] | 10 dokumentierte Tests mit Ergebnissen |
-| [[Build und Deployment|Build-und-Deployment]] | Development Build, APK-Erstellung, EAS Secrets, Play Store |
+| [[Build und Deployment]] | Development Build, APK-Erstellung, EAS Secrets, Play Store |
 
 ### Projektablauf
 
@@ -93,18 +99,10 @@ TESTEX, Schweiz</p>
 
 ---
 
-## Quick Links
-
-- [GitHub Repository](https://github.com/Lunyxium/steptracker)
-- [APK Download](https://github.com/Lunyxium/steptracker/tree/master/APK)
-- [Firebase Console](https://console.firebase.google.com/)
-- [Expo Dashboard](https://expo.dev/)
-
----
-
 ## Autor
 
-**Matt** — Applikationsentwicklung EFZ (Erwachsenenbildung)  
-TESTEX, Schweiz
+**Mathias Bäumli** (Lunyxium) 
+Informatiker Applikationsentwicklung EFZ (in Ausbildung)  
+Benedict Schule Zürich
 
 Modul 335 — Januar 2026
