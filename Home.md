@@ -96,7 +96,7 @@ TESTEX, Schweiz</p>
 ## Quick Links
 
 - [[GitHub Repository](https://github.com/Lunyxium/steptracker)](https://github.com/Lunyxium/steptracker)
-- [[APK Download](https://github.com/Lunyxium/steptracker/tree/master/APK)](https://github.com/Lunyxium/steptracker/tree/master/APK)
+- [APK Download (v1.0.0)](https://github.com/Lunyxium/steptracker/releases/tag/v1.0.0)
 - [[Firebase Console](https://console.firebase.google.com/)](https://console.firebase.google.com)
 - [[Expo Dashboard](https://expo.dev/)](https://expo.dev)
 
