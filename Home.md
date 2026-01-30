@@ -1,4 +1,36 @@
-# StepTracker — Dokumentation
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>StepTracker — Dokumentation</h1>
+<blockquote>
+<p><strong>Kompetenznachweis Modul 335</strong> — Mobile-Applikation realisieren</p>
+</blockquote>
+<hr>
+<h2>Projekt auf einen Blick</h2>
+
+Aspekt | Details
+-- | --
+App-Typ | Hybrid (Cross-Platform)
+Framework | React Native + Expo SDK 54
+Sprache | TypeScript 5.9.2
+Backend | Firebase (Auth + Firestore)
+Zielplattform | Android (physisches Gerät)
+
+
+<hr>
+<h2>Quick Links</h2>
+<ul>
+<li><a href="https://github.com/Lunyxium/steptracker">GitHub Repository</a></li>
+<li><a href="https://github.com/Lunyxium/steptracker/tree/master/APK">APK Download</a></li>
+<li><a href="https://console.firebase.google.com/">Firebase Console</a></li>
+<li><a href="https://expo.dev/">Expo Dashboard</a></li>
+</ul>
+<hr>
+<h2>Autor</h2>
+<p><strong>Matt</strong> — Applikationsentwicklung EFZ (Erwachsenenbildung)<br>
+TESTEX, Schweiz</p>
+<p>Modul 335 — Januar 2026</p></body></html><!--EndFragment-->
+</body>
+</html># StepTracker — Dokumentation
 
 > **Kompetenznachweis Modul 335** — Mobile-Applikation realisieren
 
@@ -25,6 +57,14 @@
 | **Aktor** | Haptisches Feedback (Vibration) | ✓ |
 | **Persistente Storage** | Firebase Firestore + Offline-Cache | ✓ |
 | **Authentifizierung** | Firebase Auth (Email/Passwort) | ✓ |
+
+---
+
+## Screenshots
+
+| Login | Home | History | Settings |
+|-------|------|---------|----------|
+| ![Login](https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/mockup-login.png) | ![Home](https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/mockup-home.png) | ![History](https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/mockup-history.png) | ![Settings](https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/mockup-settings.png) |
 
 ---
 
@@ -55,8 +95,10 @@
 
 ## Quick Links
 
-- [GitHub Repository](https://github.com/Lunyxium/steptracker)
-- [APK Download (v1.0.0)](https://github.com/Lunyxium/steptracker/releases/tag/v1.0.0)
+- [[GitHub Repository](https://github.com/Lunyxium/steptracker)](https://github.com/Lunyxium/steptracker)
+- [[APK Download](https://github.com/Lunyxium/steptracker/tree/master/APK)](https://github.com/Lunyxium/steptracker/tree/master/APK)
+- [[Firebase Console](https://console.firebase.google.com/)](https://console.firebase.google.com)
+- [[Expo Dashboard](https://expo.dev/)](https://expo.dev)
 
 ---
 
