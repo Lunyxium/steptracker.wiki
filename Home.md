@@ -2,6 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>StepTracker — Dokumentation</h1>
 <blockquote>
+<div align ="center">
 <p><strong>Kompetenznachweis Modul 335</strong> — Mobile-Applikation realisieren</p>
 </blockquote>
 <hr>
@@ -65,8 +66,8 @@ TESTEX, Schweiz</p>
 
 | Login | Home | History | Settings |
 |-------|------|---------|----------|
-| <img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_1.png" width="80%"> | <img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_2.png" width="80%"> | <img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_3.png" width="80%"> | <img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_4.png" width="80%"> |
-## [>Link zum kompletten Mockup-Plan-Dokument<](https://github.com/Lunyxium/steptracker/blob/master/documentation/StepTracker-Idea.pdf)
+| <div align ="center"><img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_1.png" width="80%"></div> | <div align ="center"><img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_2.png" width="80%"></div> | <div align ="center"><img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_3.png" width="80%"></div> | <div align ="center"><img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/steptracker_ideaframe_4.png" width="80%"></div> |
+## [>> Link zum kompletten Mockup-Plan-Dokument <<](https://github.com/Lunyxium/steptracker/blob/master/documentation/StepTracker-Idea.pdf)
 <br/>
 
 
@@ -101,8 +102,9 @@ TESTEX, Schweiz</p>
 
 ## Autor
 
-**Mathias Bäumli** (Lunyxium) 
+**Mathias Bäumli** (Lunyxium)  
 Informatiker Applikationsentwicklung EFZ (in Ausbildung)  
-Benedict Schule Zürich
-
-Modul 335 — Januar 2026
+Benedict Schule Zürich  
+  
+Modul 335 — Januar 2026  
+</div>
