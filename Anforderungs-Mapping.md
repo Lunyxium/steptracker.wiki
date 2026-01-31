@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Anforderungs-Mapping</h1>
+<!--StartFragment--><html><head></head><body><div align="center"><h1>Anforderungs-Mapping</h1>
 <p>Die Aufgabenstellung des Moduls 335 verlangt:</p>
 <ul>
 <li><strong>2 Sensoren/Aktoren</strong> (mindestens einer von jedem Typ)</li>
@@ -47,6 +47,6 @@ auth = initializeAuth(app, {
 }, [user, loading]);
 </code></pre>
 <hr>
-<p>[[← Technische Übersicht|Technische-Übersicht]] | [[Weiter: Firebase-Struktur →|Firebase-Struktur]]</p></body></html><!--EndFragment-->
+<p>[[← Technische Übersicht|Technische-Übersicht]] | [[Weiter: Firebase-Struktur →|Firebase-Struktur]]</p></div></body></html><!--EndFragment-->
 </body>
 </html>
