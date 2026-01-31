@@ -1,27 +1,26 @@
 <div align="center">
 
 #  StepTracker Dokumentation
+***
+###  ↝ **[[Übersicht]]**
 
-###  ↝ **[[Home]]**
-
-  ---
-
+***
   ## **––Technische Dokumentation––**
 
 ###  ↝ [[Technische Übersicht|Technische-Übersicht]]
 ###  ↝ [[Anforderungs-Mapping]]
 ###  ↝ [[Firebase-Struktur]]
-
+***
   ## **––Testing & Deployment––**
 
 ###  ↝ [[Testfälle]]  
 ###  ↝ [[Build und Deployment|Build-und-Deployment]]  
-
+***
   ## **––Projektablauf––**
 
 ###  ↝ [[Entwicklungs-Timeline]]
 
-  ---  
+***
   ## **––Quick Links––**
 
 ###  ↝ [zurück zum GitHub Repository](https://github.com/Lunyxium/steptracker)
