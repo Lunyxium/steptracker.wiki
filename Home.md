@@ -25,15 +25,7 @@ Zielplattform | Android (physisches Gerät)
 <li><a href="https://console.firebase.google.com/">Firebase Console</a></li>
 <li><a href="https://expo.dev/">Expo Dashboard</a></li>
 </ul>
-<hr>
-<h2>Autor</h2>
-<p><strong>Matt</strong> — Applikationsentwicklung EFZ (Erwachsenenbildung)<br>
-TESTEX, Schweiz</p>
-<p>Modul 335 — Januar 2026</p></body></html><!--EndFragment-->
-</body>
-</html># StepTracker — Dokumentation
 
-> **Kompetenznachweis Modul 335** — Mobile-Applikation realisieren
 
 ---
 
