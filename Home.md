@@ -20,7 +20,7 @@ Zielplattform | Android (physisches Gerät)
 <h2>Quick Links</h2>
 <ul>
 <li><a href="https://github.com/Lunyxium/steptracker">GitHub Repository</a></li>
-<li><a href="https://github.com/Lunyxium/steptracker/tree/master/APK">APK Download</a></li>
+<li><a href="https://github.com/Lunyxium/steptracker/releases/tag/v1.0.0">APK (Releaseversion) Download</a></li>
 <li><a href="https://console.firebase.google.com/">Firebase Console</a></li>
 <li><a href="https://expo.dev/">Expo Dashboard</a></li>
 </ul>
