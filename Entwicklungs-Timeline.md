@@ -47,6 +47,8 @@ Nach einigem Überlegen fiel die Wahl auf eine **Schrittzähler-App**:
 
 ### Screen-Planung
 
+<img src="https://raw.githubusercontent.com/Lunyxium/steptracker/master/documentation/Screenshot_StepTracker.jpeg" width="70%">
+
 Vor dem Coden wurden die Screens auf Papier skizziert:
 
 | Screen | Inhalt |
