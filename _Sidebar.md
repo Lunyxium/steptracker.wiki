@@ -6,23 +6,23 @@
 
   ---
 
-  ## **Technische Dokumentation**
+  ## **––Technische Dokumentation––**
 
-###  ↝ [[Technische Übersicht|Technische-Übersicht]]  
-###  ↝ [[Anforderungs-Mapping]]  
-###  ↝ [[Firebase-Struktur]]  
+###  ↝ [[Technische Übersicht|Technische-Übersicht]]
+###  ↝ [[Anforderungs-Mapping]]
+###  ↝ [[Firebase-Struktur]]
 
-  ## **Testing & Deployment  **
+  ## **––Testing & Deployment––**
 
 ###  ↝ [[Testfälle]]  
 ###  ↝ [[Build und Deployment|Build-und-Deployment]]  
 
-  ## **Projektablauf**
+  ## **––Projektablauf––**
 
 ###  ↝ [[Entwicklungs-Timeline]]
 
   ---  
-  ## **<< Quick Links >>**
+  ## **––Quick Links––**
 
 ###  ↝ [zurück zum GitHub Repository](https://github.com/Lunyxium/steptracker)
 ###  ↝ [APK Download (v1.0.0)](https://github.com/Lunyxium/steptracker/releases/tag/v1.0.0)
