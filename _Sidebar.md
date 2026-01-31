@@ -1,7 +1,7 @@
 <div align="center">
 
 #  StepTracker Dokumentation
-***
+
 ###  ↝ **[[Übersicht]]**
 
 ***
