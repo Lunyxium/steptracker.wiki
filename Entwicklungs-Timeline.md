@@ -372,6 +372,14 @@ Diese Wiki-Dokumentation wurde erstellt mit allen technischen Details, Anforderu
 | Doku & Build | 4 |
 | **Total** | **~42 Stunden** |
 
----
+***
+
+Natürlich gibt es auch jetzt in der 1.0 Version noch Bugs aber diejenigen die den Gebrauch der App unterbrochen oder verhindert haben wurden ausgemerzt.
+Zum Beispiel verschwindet kurz die Schrittzahl wenn man die App verlässt und sie wieder öffnet, aber durch den Reload der Datenbank bei Firebase oder auch das wechseln des Tabs in der App werden diese Zahlen schnell wieder angezeigt.
+
+Am Ende steht da nun ein starkes Gerüst für eine App welche man ohne Probleme weiterentwickeln könnte oder auch für iOS anpassen könnte um es für weitere User bereit zu stellen.
+
+
+***
 
 [[← Build und Deployment|Build-und-Deployment]] | [[Zurück zur Übersicht|Home]]
