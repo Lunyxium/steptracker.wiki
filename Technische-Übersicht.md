@@ -1,7 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
-<div align="center"><h1>Technische Übersicht</h1>
+<!--StartFragment--><html><head></head><body><h1>Technische Übersicht</h1>
 <h2>Framework &amp; App-Typ</h2>
 <p>StepTracker ist eine <strong>Hybrid-App</strong> (Cross-Platform), entwickelt mit <strong>React Native</strong> und dem <strong>Expo-Framework</strong>. Die App läuft nativ auf Android und iOS, wird aber mit TypeScript/JavaScript entwickelt.  
 (Hinweis: App wurde nur auf Android getestet, sollte aber durch ReactNative und einen sauberen Build auch auf iOS Smartphones funktionieren)</p>
